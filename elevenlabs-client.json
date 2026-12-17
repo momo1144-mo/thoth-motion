@@ -1,0 +1,25 @@
+{
+  "client_id": "https://momo1144-mo.github.io/thoth-motion/elevenlabs-client.json",
+  "client_name": "Thoth Motion",
+  "client_uri": "https://momo1144-mo.github.io/thoth-motion/",
+  "redirect_uris": [
+    "http://127.0.0.1:45789/callback",
+    "http://127.0.0.1:45790/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "text_to_speech flows user_read"
+}{
+  "client_id": "https://momo1144-mo.github.io/thoth-motion/elevenlabs-client.json",
+  "client_name": "تحوت موشن",
+  "client_uri": "https://momo1144-mo.github.io/thoth-motion/",
+  "redirect_uris": [
+    "http://127.0.0.1:45789/callback",
+    "http://127.0.0.1:45790/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "text_to_speech flows user_read"
+}
